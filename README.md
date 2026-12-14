@@ -66,3 +66,4 @@ Yes. Open Flare Designer and toggle each element to change size, color, and inte
 Videocopilot Optical Flares is a plugin by Video Copilot. Windows is a trademark of Microsoft Corporation. All product names are acknowledged as property of their respective owners.
 
 <!-- m:adfd8c2987 -->
+
